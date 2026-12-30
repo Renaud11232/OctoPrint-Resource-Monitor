@@ -27,6 +27,7 @@ class Monitor:
 			"acpitz": 1,
 			"scpi_sensors": 1,
 			"k10temp": 1,
+			"via_cputemp": 1,
 			"aml_thermal": 1000
 		}
 		for key, multiplier in temperature_possible_keys.items():
